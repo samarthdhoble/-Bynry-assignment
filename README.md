@@ -14,7 +14,10 @@ For the final consolidated submission, see the [PDF](./StockFlow_Backend_CaseStu
 - **[Part 2: Database Design](https://github.com/samarthdhoble/-Bynry-assignment/blob/main/PART_2.ipynb)**  
   - Designed a relational database schema to handle companies, warehouses, products, suppliers, and bundles.  
   - Implemented relationships, constraints, and indexing strategies.  
-  - Identified missing requirements and raised clarifying questions.
+  - Identified missing requirements and raised clarifying questions.  
+
+  📊 **Entity Relationship Diagram (ERD):**  
+  ![Database ERD](https://github.com/samarthdhoble/-Bynry-assignment/blob/main/DB%20-%20Entity%20Relationship%20Diagram.png)
 
 - **[Part 3: API Design & Implementation](https://github.com/samarthdhoble/-Bynry-assignment/blob/main/PART_3.ipynb)**  
   - Implemented an API endpoint for low-stock alerts.  
